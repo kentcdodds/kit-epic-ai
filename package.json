@@ -1,0 +1,24 @@
+{
+  "name": "kit-subscriber-tagger",
+  "version": "1.0.0",
+  "description": "Script to find subscribers with non-blank properties and apply appropriate tags",
+  "main": "index.ts",
+  "scripts": {
+    "start": "tsx index.ts",
+    "dry-run": "tsx index.ts --dry-run",
+    "build": "tsc",
+    "dev": "tsx --watch index.ts"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.1",
+    "typescript": "^5.9.2",
+    "tsx": "^4.20.5"
+  },
+  "keywords": ["kit", "convertkit", "subscribers", "tags"],
+  "author": "",
+  "license": "MIT"
+}
